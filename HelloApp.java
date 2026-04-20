@@ -1,4 +1,5 @@
-public class HelloApp {
+public class HelloUC7 {
+ public class HelloUC7 {
     public static void main(String[] args) {
 
         String greeting;
@@ -15,4 +16,3 @@ public class HelloApp {
         // Display the greeting
         System.out.println(greeting);
     }
-}
